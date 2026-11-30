@@ -15,7 +15,10 @@ then rebuild the app. To use a different name or format, update both the
 ## Running
 
 ```bash
-flutter pub get
-flutter test
-flutter run
+./run-hello-app.sh
 ```
+
+This boots the `sample_flutter` Android emulator if no device is attached
+(set `AVD_NAME` to use another one), then runs `flutter pub get` and
+`flutter run`. Extra arguments go to `flutter run`, e.g.
+`./run-hello-app.sh --release`. Tests run with `flutter test`.
